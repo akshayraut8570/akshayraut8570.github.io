@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name</title>
+  <style>
+    :root { --text: #222; --muted: #666; --accent: #2a6df4; --bg: #fff; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, sans-serif;
+      color: var(--text); background: var(--bg); line-height: 1.6;
+    }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 1.5rem; }
+    header { padding-top: 3rem; }
+    h1 { margin: 0; font-size: 2.2rem; }
+    .tagline { color: var(--muted); margin-top: .25rem; }
+    nav a { margin-right: 1rem; color: var(--accent); text-decoration: none; }
+    h2 { margin-top: 2.5rem; border-bottom: 1px solid #eee; padding-bottom: .3rem; }
+    a { color: var(--accent); }
+    footer { color: var(--muted); font-size: .9rem; text-align: center; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #eee; --muted: #aaa; --bg: #121212; }
+      h2 { border-color: #333; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p class="tagline">Writer, developer, and maker of things.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>A few sentences about who you are and what you care about.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Project One</strong>: A short description. <a href="#">Link</a></li>
+        <li><strong>Project Two</strong>: A short description. <a href="#">Link</a></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+</body>
+</html>
